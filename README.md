@@ -56,3 +56,8 @@ To deploy, import the repository into Vercel.
 - **A single static page over a framework or CMS:** a lassi shop website needs to load fast and be easy to maintain, so plain HTML/CSS/JS with no build step keeps hosting free and updates simple.
 - **An informational site with a WhatsApp enquiry form over an ordering system:** the shop needed a web presence first, so the site focuses on menu, story and visit information, with enquiries handled on WhatsApp rather than a shop that would need payment and delivery handling.
 - **Prices left off the site over listing prices that may change:** the shop can update prices without a site change, so the site never shows an out-of-date price.
+
+## Updating the Content
+
+After starting the local server with `npx serve .`, open the address printed in the terminal (usually `http://localhost:3000`) to preview the site. To update the menu, address or hours, edit `index.html`, check the change in the local preview, and then commit it so the deployed site can be refreshed.
+
